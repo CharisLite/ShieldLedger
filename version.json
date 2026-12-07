@@ -1,0 +1,10 @@
+{
+  "version": "0.9.0",
+  "released": "2026-12-20",
+  "download_url": "https://YOUR-WEBSITE/download",
+  "notes": [
+    "Short line about what is new",
+    "Another short line (up to 8 lines, 200 characters each)"
+  ],
+  "urgent": false
+}
