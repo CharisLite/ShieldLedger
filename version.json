@@ -8,5 +8,10 @@
     "PDF, Excel and Word reports",
     "14-day free trial with all features"
   ],
+  "engine": {
+    "base": "https://github.com/ollama/ollama/releases/latest/download",
+    "asset": "ollama-windows-amd64.zip",
+    "sums": "sha256sum.txt"
+  },
   "urgent": false
 }
