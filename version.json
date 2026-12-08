@@ -1,10 +1,10 @@
 {
-  "version": "0.9.0",
-  "released": "2026-12-20",
+  "version": "0.8.6",
+  "released": "2026-12-08",
   "download_url": "https://github.com/CharisLite/ShieldLedger",
   "notes": [
-    "Short line about what is new",
-    "Another short line (up to 8 lines, 200 characters each)"
+    "A dashboard with key figures, charts and a plain-language overview, plus forecasts and trends.",
+    "An Ask your data tool for plain-language questions, and a separate AI Chat that doesn't read your uploaded datasets."
   ],
   "urgent": false
 }
