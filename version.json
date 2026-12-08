@@ -1,10 +1,9 @@
 {
   "version": "0.8.6",
-  "released": "2026-12-08",
-  "download_url": "https://github.com/CharisLite/ShieldLedger",
+  "released": "2026-12-20",
+  "download_url": "https://github.com/CharisLite/ShieldLedger/releases/latest/download/ShieldLedgerSetup-0.8.6",
   "notes": [
-    "A dashboard with key figures, charts and a plain-language overview, plus forecasts and trends.",
-    "An Ask your data tool for plain-language questions, and a separate AI Chat that doesn't read your uploaded datasets."
+    "First public release of ShieldLedger for Windows"
   ],
   "urgent": false
 }
