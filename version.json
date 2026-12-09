@@ -2,11 +2,12 @@
   "version": "0.8.6",
   "released": "2026-12-08",
   "download_url": "https://github.com/CharisLite/ShieldLedger/releases/latest/download/ShieldLedgerSetup-0.8.6.exe",
+  "help_url": "https://github.com/CharisLite/ShieldLedger",
   "notes": [
     "First public release of ShieldLedger for Windows",
     "Dashboard, plain-language questions and AI Chat",
-    "PDF, Excel and Word reports",
-    "14-day free trial with all features"
+    "Free plan with watermarked PDF reports; Pro unlocks Word and Excel",
+    "One-click local AI setup"
   ],
   "engine": {
     "base": "https://github.com/ollama/ollama/releases/latest/download",
